@@ -15,7 +15,7 @@ GEMINI_API_KEY=""
 GOOGLE_TTS_API_KEY=""
 
 # Form that receives the messages left through the assistant. See docs/DEPLOY.md, section 11.
-# Google Forms: https://docs.google.com/forms/d/e/<id>/formResponse
+# Formspree: https://formspree.io/f/<id>
 CONTACT_FORM_URL=""
-# Fields for name, email and message, in this order. Google Forms: "entry.111,entry.222,entry.333"
+# Fields for name, email and message, in this order.
 CONTACT_FORM_FIELDS="name,email,message"

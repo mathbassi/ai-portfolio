@@ -124,14 +124,13 @@ A tabela conferida em 21/12/2026 dá 1 milhão de caracteres por mês e cobra US
 
 O assistente pergunta a mensagem, o nome e o e-mail, mostra uma prévia e só envia depois da confirmação. O Worker repassa os três campos a um formulário seu. Sem esta etapa, o assistente indica o e-mail e o LinkedIn.
 
-### Google Forms
+### Formspree
 
-1. Crie um formulário em <https://forms.google.com> com três perguntas, nesta ordem: **Nome** (resposta curta), **E-mail** (resposta curta) e **Mensagem** (parágrafo). Em Configurações, não exija login nem ative a coleta automática de e-mails, e publique o formulário para qualquer pessoa com o link.
-2. Em **Respostas**, no menu de três pontos, ative as notificações por e-mail.
-3. No menu do formulário, escolha a opção de **link preenchido automaticamente**, preencha os três campos e copie o link. Ele tem este formato: `https://docs.google.com/forms/d/e/ID/viewform?usp=pp_url&entry.111=…&entry.222=…&entry.333=…`.
-4. `CONTACT_FORM_URL` é o endereço com `formResponse` no lugar de `viewform` e sem nada depois. `CONTACT_FORM_FIELDS` são os três códigos, na ordem nome, e-mail e mensagem: `entry.111,entry.222,entry.333`.
+1. Crie um formulário em <https://formspree.io> e confirme o e-mail que recebe as mensagens.
+2. `CONTACT_FORM_URL` é o endpoint, no formato `https://formspree.io/f/ID`.
+3. `CONTACT_FORM_FIELDS` é `name,email,message`.
 
-Outro serviço que aceite `POST` de formulário também serve, com os nomes dos campos dele.
+Outro serviço que aceite `POST` de formulário vindo de um servidor também serve, com os nomes dos campos dele. O Google Forms não serve: ele responde a parte dos envios da Cloudflare com uma verificação contra robôs (302), e a mensagem se perde.
 
 ### Configurar
 

@@ -29,7 +29,7 @@ export interface ContactDeps {
   spend: () => Promise<boolean>;
 }
 
-/** Posts like a browser form, which Google Forms and services such as Formspree accept. */
+/** Posts like a browser form, which services such as Formspree accept. */
 export function formDelivery(
   url: string,
   fields: string | undefined,
