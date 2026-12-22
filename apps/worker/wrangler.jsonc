@@ -3,6 +3,9 @@
   "name": "ai-portfolio",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Only the main address answers; old versions stay unreachable.
+  "preview_urls": false,
   "assets": {
     "directory": "../web/dist",
     "binding": "ASSETS",
