@@ -170,10 +170,13 @@ export function createApp(
     const { deliver, spend } = makeContactDeps(c.env);
     if (!deliver) throw new ApiError(503, 'provider_unavailable');
     if (!(await spend())) throw new ApiError(429, 'rate_limited');
-    const delivered = await deliver(request);
+    const { ok, status } = await deliver(request);
     // Only the outcome: who wrote and what was written never reach the logs.
-    deps.telemetry.record('contact', { 'app.delivered': delivered });
-    if (!delivered) throw new ApiError(503, 'provider_unavailable');
+    deps.telemetry.record('contact', {
+      'app.delivered': ok,
+      'http.response.status_code': status,
+    });
+    if (!ok) throw new ApiError(503, 'provider_unavailable');
     c.header('Cache-Control', 'no-store');
     return c.json({ status: 'sent' });
   });

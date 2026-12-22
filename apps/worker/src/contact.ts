@@ -16,9 +16,15 @@ export function takeMessage(state: ContactLedger | undefined, now: number): Cont
   return sent < DAILY_MESSAGES ? { day, sent: sent + 1 } : null;
 }
 
+/** `status` is what the form answered. Without it, the form was not reached in time. */
+export interface Delivery {
+  ok: boolean;
+  status?: number;
+}
+
 export interface ContactDeps {
   /** Null when no form is configured. Resolves to whether the form accepted the message. */
-  deliver: ((request: ContactRequest) => Promise<boolean>) | null;
+  deliver: ((request: ContactRequest) => Promise<Delivery>) | null;
   /** Counts the message before the delivery. False means there is no room, or nobody is counting. */
   spend: () => Promise<boolean>;
 }
@@ -49,9 +55,9 @@ export function formDelivery(
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
       await response.body?.cancel();
-      return response.status >= 200 && response.status < 300;
+      return { ok: response.ok, status: response.status };
     } catch {
-      return false;
+      return { ok: false };
     }
   };
 }
@@ -61,7 +67,7 @@ export function createContactDeps(env: Env): ContactDeps {
     // The mock environment never reaches the real form, even with the secret set.
     deliver:
       env.ENVIRONMENT === 'mock'
-        ? () => Promise.resolve(true)
+        ? () => Promise.resolve({ ok: true })
         : env.CONTACT_FORM_URL
           ? formDelivery(env.CONTACT_FORM_URL, env.CONTACT_FORM_FIELDS)
           : null,

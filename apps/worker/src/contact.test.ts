@@ -13,7 +13,7 @@ describe('form delivery', () => {
   it('posts the configured fields', async () => {
     const send = answer(200);
     const deliver = formDelivery('https://form.example/x', 'entry.1, entry.2, entry.3', send)!;
-    expect(await deliver(REQUEST)).toBe(true);
+    expect(await deliver(REQUEST)).toEqual({ ok: true, status: 200 });
     const body = send.mock.calls[0]![1]!.body as URLSearchParams;
     expect(Object.fromEntries(body)).toEqual({
       'entry.1': 'Ana',
@@ -24,10 +24,12 @@ describe('form delivery', () => {
   it('is not a delivery when the form refuses, redirects or is unreachable', async () => {
     for (const status of [302, 400, 500]) {
       const deliver = formDelivery('https://form.example/x', undefined, answer(status))!;
-      expect(await deliver(REQUEST)).toBe(false);
+      expect(await deliver(REQUEST)).toEqual({ ok: false, status });
     }
     const down = vi.fn<typeof fetch>(() => Promise.reject(new Error('down')));
-    expect(await formDelivery('https://form.example/x', undefined, down)!(REQUEST)).toBe(false);
+    expect(await formDelivery('https://form.example/x', undefined, down)!(REQUEST)).toEqual({
+      ok: false,
+    });
   });
   it('refuses a broken configuration', () => {
     expect(formDelivery('form.example', undefined)).toBeNull();
@@ -53,7 +55,7 @@ describe('POST /api/contact', () => {
       () => s.deps,
       undefined,
       () => ({
-        deliver: () => Promise.resolve(true),
+        deliver: () => Promise.resolve({ ok: true }),
         spend: () => Promise.resolve(true),
         ...deps,
       }),
@@ -71,7 +73,7 @@ describe('POST /api/contact', () => {
   };
 
   it('delivers and logs nothing about the visitor', async () => {
-    const deliver = vi.fn(() => Promise.resolve(true));
+    const deliver = vi.fn(() => Promise.resolve({ ok: true }));
     const { response, s } = post({ deliver });
     expect((await response).status).toBe(200);
     expect(deliver).toHaveBeenCalledWith(REQUEST);
@@ -79,7 +81,9 @@ describe('POST /api/contact', () => {
   });
   it('never claims success without a delivery', async () => {
     expect((await post({ deliver: null }).response).status).toBe(503);
-    expect((await post({ deliver: () => Promise.resolve(false) }).response).status).toBe(503);
+    expect((await post({ deliver: () => Promise.resolve({ ok: false }) }).response).status).toBe(
+      503,
+    );
     expect((await post({ spend: () => Promise.resolve(false) }).response).status).toBe(429);
     expect((await post({}, REQUEST, false).response).status).toBe(429);
   });
