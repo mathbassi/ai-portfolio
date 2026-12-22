@@ -1,0 +1,159 @@
+[
+  {
+    "id": "who",
+    "intent": "about",
+    "visibility": "public",
+    "keywords": [
+      "quem e",
+      "who is",
+      "quien es",
+      "sobre o matheus",
+      "about matheus",
+      "apresente",
+      "resumo profissional"
+    ],
+    "question": {
+      "pt-BR": "Quem é o Matheus?",
+      "en-US": "Who is Matheus?",
+      "es-ES": "¿Quién es Matheus?"
+    },
+    "answer": {
+      "pt-BR": "O Matheus é AI Technical Lead na NTT DATA. No dia a dia, trabalha com agentes de IA, servidores MCP e engenharia de qualidade, em projetos internacionais.",
+      "en-US": "Matheus is an AI Technical Lead at NTT DATA. He works with AI agents, MCP servers and quality engineering, on international projects.",
+      "es-ES": "Matheus es AI Technical Lead en NTT DATA. Trabaja con agentes de IA, servidores MCP e ingeniería de calidad, en proyectos internacionales."
+    }
+  },
+  {
+    "id": "ai-experience",
+    "intent": "ai",
+    "visibility": "public",
+    "keywords": [
+      "experiencia com ia",
+      "experiencia com inteligencia artificial",
+      "trabalha com ia",
+      "trabalha com inteligencia artificial",
+      "experience with ai",
+      "ai experience",
+      "work with ai",
+      "artificial intelligence",
+      "experiencia con ia",
+      "inteligencia artificial",
+      "trabaja con ia"
+    ],
+    "question": {
+      "pt-BR": "Qual sua experiência com IA?",
+      "en-US": "What is his experience with AI?",
+      "es-ES": "¿Qué experiencia tiene con IA?"
+    },
+    "answer": {
+      "pt-BR": "O primeiro contato foi na DXC, com automações de IA tradicional que respondiam e-mails. Hoje ele cria agentes de IA e servidores MCP, e integra modelos de linguagem ao desenvolvimento e ao QA. Foi um dos responsáveis por levar a IA para os QAs na NTT DATA.",
+      "en-US": "His first contact was at DXC, with traditional AI automations that answered emails. Today he builds AI agents and MCP servers, and brings language models into development and QA. He was one of the people responsible for introducing AI to the QAs at NTT DATA.",
+      "es-ES": "Su primer contacto fue en DXC, con automatizaciones de IA tradicional que respondían correos. Hoy crea agentes de IA y servidores MCP, e integra modelos de lenguaje en el desarrollo y el QA. Fue uno de los responsables de llevar la IA a los QA en NTT DATA."
+    }
+  },
+  {
+    "id": "agents",
+    "intent": "agents",
+    "visibility": "public",
+    "keywords": [
+      "trabalha com agentes",
+      "agentes de ia",
+      "agentes",
+      "ai agents",
+      "agents",
+      "trabaja con agentes"
+    ],
+    "question": {
+      "pt-BR": "Como ele trabalha com agentes?",
+      "en-US": "How does he work with agents?",
+      "es-ES": "¿Cómo trabaja con agentes?"
+    },
+    "answer": {
+      "pt-BR": "Ele sabe criar agentes de IA, dar a cada um o seu papel, orquestrar vários deles e conectá-los a ferramentas com servidores MCP. O que ele desenvolve na NTT DATA pertence à empresa e não é mostrado aqui. Um exemplo pessoal é este site, com o assistente que está respondendo.",
+      "en-US": "He knows how to build AI agents, give each one its own role, orchestrate several of them and connect them to tools with MCP servers. What he develops at NTT DATA belongs to the company and is not shown here. A personal example is this site, with the assistant that is answering you.",
+      "es-ES": "Sabe crear agentes de IA, dar a cada uno su papel, orquestar varios y conectarlos a herramientas con servidores MCP. Lo que desarrolla en NTT DATA pertenece a la empresa y no se muestra aquí. Un ejemplo personal es este sitio, con el asistente que te está respondiendo."
+    }
+  },
+  {
+    "id": "international",
+    "intent": "international",
+    "visibility": "public",
+    "keywords": ["internacional", "international"],
+    "question": {
+      "pt-BR": "Ele tem experiência internacional?",
+      "en-US": "Does he have international experience?",
+      "es-ES": "¿Tiene experiencia internacional?"
+    },
+    "answer": {
+      "pt-BR": "Tem, sim. O Matheus trabalha em projetos internacionais. Em dezembro de 2026, fez uma apresentação em Barcelona para líderes da NTT DATA do Brasil, da Espanha e do Japão.",
+      "en-US": "Yes, he does. Matheus works on international projects. In December 2026, he gave a presentation in Barcelona to NTT DATA leaders from Brazil, Spain and Japan.",
+      "es-ES": "Sí. Matheus trabaja en proyectos internacionales. En diciembre de 2026, hizo una presentación en Barcelona para líderes de NTT DATA de Brasil, España y Japón."
+    }
+  },
+  {
+    "id": "education",
+    "intent": "education",
+    "visibility": "public",
+    "keywords": [
+      "faculdade",
+      "graduacao",
+      "formacao academica",
+      "formacao superior",
+      "qual a formacao",
+      "universidade",
+      "se formou",
+      "formado em",
+      "university",
+      "college",
+      "degree",
+      "graduate",
+      "graduated",
+      "universidad",
+      "titulo universitario",
+      "formacion academica",
+      "se graduo"
+    ],
+    "question": {
+      "pt-BR": "Qual é a formação dele?",
+      "en-US": "What is his education?",
+      "es-ES": "¿Cuál es su formación?"
+    },
+    "answer": {
+      "pt-BR": "O Matheus cursou parte da graduação em Ciência da Computação na Universidade Paulista e desenvolveu a carreira na prática: desde 2018 em qualidade de software e, hoje, na liderança técnica em IA.",
+      "en-US": "Matheus completed part of a degree in Computer Science at Universidade Paulista and built his career in practice: in software quality since 2018 and, today, in AI technical leadership.",
+      "es-ES": "Matheus cursó parte de la carrera de Ciencias de la Computación en la Universidade Paulista y desarrolló su trayectoria en la práctica: desde 2018 en calidad de software y, hoy, en el liderazgo técnico de IA."
+    }
+  },
+  {
+    "id": "private",
+    "intent": "private",
+    "visibility": "public",
+    "keywords": [
+      "salario",
+      "salary",
+      "sueldo",
+      "pretensao salarial",
+      "quanto ganha",
+      "endereco",
+      "address",
+      "direccion",
+      "telefone",
+      "phone",
+      "telefono",
+      "idade",
+      "how old",
+      "cpf",
+      "estado civil"
+    ],
+    "question": {
+      "pt-BR": "Informações pessoais",
+      "en-US": "Personal information",
+      "es-ES": "Información personal"
+    },
+    "answer": {
+      "pt-BR": "Essa informação não está no portfólio. Para assuntos assim, o melhor é falar direto com o Matheus pelo LinkedIn.",
+      "en-US": "That is not something the portfolio covers. For matters like this, it’s best to talk to Matheus directly on LinkedIn.",
+      "es-ES": "Esa información no está en el portafolio. Para estos temas, lo mejor es hablar directamente con Matheus por LinkedIn."
+    }
+  }
+]

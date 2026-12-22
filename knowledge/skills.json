@@ -1,0 +1,529 @@
+[
+  {
+    "id": "artificial-intelligence",
+    "name": {
+      "pt-BR": "Inteligência artificial",
+      "en-US": "Artificial intelligence",
+      "es-ES": "Inteligencia artificial"
+    },
+    "skills": [
+      {
+        "id": "ai-agents",
+        "name": {
+          "pt-BR": "Agentes de IA",
+          "en-US": "AI agents",
+          "es-ES": "Agentes de IA"
+        },
+        "aliases": [
+          "agentes",
+          "agents",
+          "ai agent",
+          "agente de ia",
+          "agentes de inteligencia artificial",
+          "multi-agent",
+          "multiagente"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "agentic-workflows",
+        "name": {
+          "pt-BR": "Fluxos agênticos",
+          "en-US": "Agentic workflows",
+          "es-ES": "Flujos agénticos"
+        },
+        "aliases": [
+          "agentic",
+          "workflows agenticos",
+          "orquestracao de agentes",
+          "agent orchestration"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "mcp",
+        "name": {
+          "pt-BR": "Model Context Protocol (MCP)",
+          "en-US": "Model Context Protocol (MCP)",
+          "es-ES": "Model Context Protocol (MCP)"
+        },
+        "aliases": ["mcp", "model context protocol", "mcp server", "servidor mcp"],
+        "kind": "technology"
+      },
+      {
+        "id": "rag",
+        "name": {
+          "pt-BR": "Geração aumentada por recuperação (RAG)",
+          "en-US": "Retrieval-augmented generation (RAG)",
+          "es-ES": "Generación aumentada por recuperación (RAG)"
+        },
+        "aliases": [
+          "rag",
+          "retrieval augmented generation",
+          "geracao aumentada por recuperacao",
+          "generacion aumentada por recuperacion"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "llm",
+        "name": {
+          "pt-BR": "Modelos de linguagem (LLM)",
+          "en-US": "Large language models",
+          "es-ES": "Modelos de lenguaje (LLM)"
+        },
+        "aliases": [
+          "llm",
+          "llms",
+          "large language models",
+          "modelos de linguagem",
+          "modelos de lenguaje"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "generative-ai",
+        "name": {
+          "pt-BR": "IA generativa",
+          "en-US": "Generative AI",
+          "es-ES": "IA generativa"
+        },
+        "aliases": ["genai", "gen ai", "generative ai", "ia generativa"],
+        "kind": "practice"
+      },
+      {
+        "id": "llm-gateway",
+        "name": {
+          "pt-BR": "LLM Gateway",
+          "en-US": "LLM Gateway",
+          "es-ES": "LLM Gateway"
+        },
+        "aliases": ["ai gateway", "model gateway"],
+        "kind": "practice"
+      },
+      {
+        "id": "prompt-engineering",
+        "name": {
+          "pt-BR": "Engenharia de prompt",
+          "en-US": "Prompt engineering",
+          "es-ES": "Ingeniería de prompts"
+        },
+        "aliases": [
+          "prompt engineering",
+          "engenharia de prompt",
+          "prompts",
+          "ingenieria de prompts"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "ai-observability",
+        "name": {
+          "pt-BR": "Observabilidade de IA",
+          "en-US": "AI observability",
+          "es-ES": "Observabilidad de IA"
+        },
+        "aliases": ["observability", "observabilidade", "observabilidad"],
+        "kind": "practice"
+      },
+      {
+        "id": "azure-openai",
+        "name": {
+          "pt-BR": "Azure OpenAI",
+          "en-US": "Azure OpenAI",
+          "es-ES": "Azure OpenAI"
+        },
+        "aliases": ["openai", "azure open ai"],
+        "kind": "technology"
+      },
+      {
+        "id": "traditional-ai",
+        "name": {
+          "pt-BR": "IA tradicional (sem LLM)",
+          "en-US": "Traditional AI (non-LLM)",
+          "es-ES": "IA tradicional (sin LLM)"
+        },
+        "aliases": ["ia tradicional", "traditional ai", "classic ai"],
+        "kind": "practice"
+      }
+    ]
+  },
+  {
+    "id": "software-development",
+    "name": {
+      "pt-BR": "Desenvolvimento de software",
+      "en-US": "Software development",
+      "es-ES": "Desarrollo de software"
+    },
+    "skills": [
+      {
+        "id": "software-engineering",
+        "name": {
+          "pt-BR": "Engenharia de software",
+          "en-US": "Software engineering",
+          "es-ES": "Ingeniería de software"
+        },
+        "aliases": [
+          "software engineering",
+          "desenvolvimento de software",
+          "software development",
+          "desarrollo de software"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "python",
+        "name": {
+          "pt-BR": "Python",
+          "en-US": "Python",
+          "es-ES": "Python"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "java",
+        "name": {
+          "pt-BR": "Java",
+          "en-US": "Java",
+          "es-ES": "Java"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "javascript",
+        "name": {
+          "pt-BR": "JavaScript",
+          "en-US": "JavaScript",
+          "es-ES": "JavaScript"
+        },
+        "aliases": ["js"],
+        "kind": "technology"
+      },
+      {
+        "id": "typescript",
+        "name": {
+          "pt-BR": "TypeScript",
+          "en-US": "TypeScript",
+          "es-ES": "TypeScript"
+        },
+        "aliases": ["ts"],
+        "kind": "technology"
+      },
+      {
+        "id": "nodejs",
+        "name": {
+          "pt-BR": "Node.js",
+          "en-US": "Node.js",
+          "es-ES": "Node.js"
+        },
+        "aliases": ["node", "nodejs"],
+        "kind": "technology"
+      },
+      {
+        "id": "fastapi",
+        "name": {
+          "pt-BR": "FastAPI",
+          "en-US": "FastAPI",
+          "es-ES": "FastAPI"
+        },
+        "aliases": ["fast api"],
+        "kind": "technology"
+      },
+      {
+        "id": "mysql",
+        "name": {
+          "pt-BR": "MySQL",
+          "en-US": "MySQL",
+          "es-ES": "MySQL"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "game-development",
+        "name": {
+          "pt-BR": "Desenvolvimento de jogos com IA",
+          "en-US": "Game development with AI",
+          "es-ES": "Desarrollo de juegos con IA"
+        },
+        "aliases": ["game development", "jogos", "games", "juegos"],
+        "kind": "practice"
+      },
+      {
+        "id": "system-integration",
+        "name": {
+          "pt-BR": "Integração de sistemas",
+          "en-US": "Systems integration",
+          "es-ES": "Integración de sistemas"
+        },
+        "aliases": ["system integration"],
+        "kind": "practice"
+      }
+    ]
+  },
+  {
+    "id": "quality-engineering",
+    "name": {
+      "pt-BR": "Engenharia de qualidade",
+      "en-US": "Quality engineering",
+      "es-ES": "Ingeniería de calidad"
+    },
+    "skills": [
+      {
+        "id": "quality-engineering",
+        "name": {
+          "pt-BR": "Engenharia de qualidade",
+          "en-US": "Quality engineering",
+          "es-ES": "Ingeniería de calidad"
+        },
+        "aliases": [
+          "quality engineering",
+          "qa",
+          "quality assurance",
+          "qualidade de software",
+          "calidad de software"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "test-automation",
+        "name": {
+          "pt-BR": "Automação de testes",
+          "en-US": "Test automation",
+          "es-ES": "Automatización de pruebas"
+        },
+        "aliases": [
+          "test automation",
+          "automacao de testes",
+          "testes automatizados",
+          "automated testing",
+          "automated tests",
+          "automatizacion de pruebas",
+          "pruebas automatizadas"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "selenium",
+        "name": {
+          "pt-BR": "Selenium",
+          "en-US": "Selenium",
+          "es-ES": "Selenium"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "playwright",
+        "name": {
+          "pt-BR": "Playwright",
+          "en-US": "Playwright",
+          "es-ES": "Playwright"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "cucumber",
+        "name": {
+          "pt-BR": "Cucumber",
+          "en-US": "Cucumber",
+          "es-ES": "Cucumber"
+        },
+        "aliases": ["bdd", "gherkin"],
+        "kind": "technology"
+      },
+      {
+        "id": "junit",
+        "name": {
+          "pt-BR": "JUnit",
+          "en-US": "JUnit",
+          "es-ES": "JUnit"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "restassured",
+        "name": {
+          "pt-BR": "RestAssured",
+          "en-US": "RestAssured",
+          "es-ES": "RestAssured"
+        },
+        "aliases": ["rest assured", "rest-assured"],
+        "kind": "technology"
+      }
+    ]
+  },
+  {
+    "id": "cloud-devops",
+    "name": {
+      "pt-BR": "Cloud e DevOps",
+      "en-US": "Cloud and DevOps",
+      "es-ES": "Cloud y DevOps"
+    },
+    "skills": [
+      {
+        "id": "cloud",
+        "name": {
+          "pt-BR": "Computação em nuvem",
+          "en-US": "Cloud computing",
+          "es-ES": "Computación en la nube"
+        },
+        "aliases": ["cloud", "cloud computing", "nuvem", "nube"],
+        "kind": "practice"
+      },
+      {
+        "id": "devops",
+        "name": {
+          "pt-BR": "DevOps",
+          "en-US": "DevOps",
+          "es-ES": "DevOps"
+        },
+        "aliases": ["ci/cd", "ci cd"],
+        "kind": "practice"
+      },
+      {
+        "id": "azure",
+        "name": {
+          "pt-BR": "Azure",
+          "en-US": "Azure",
+          "es-ES": "Azure"
+        },
+        "aliases": ["microsoft azure"],
+        "kind": "technology"
+      },
+      {
+        "id": "azure-devops",
+        "name": {
+          "pt-BR": "Azure DevOps",
+          "en-US": "Azure DevOps",
+          "es-ES": "Azure DevOps"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "azure-functions",
+        "name": {
+          "pt-BR": "Azure Functions",
+          "en-US": "Azure Functions",
+          "es-ES": "Azure Functions"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "azure-web-apps",
+        "name": {
+          "pt-BR": "Azure Web Apps",
+          "en-US": "Azure Web Apps",
+          "es-ES": "Azure Web Apps"
+        },
+        "aliases": ["azure app service"],
+        "kind": "technology"
+      },
+      {
+        "id": "docker",
+        "name": {
+          "pt-BR": "Docker",
+          "en-US": "Docker",
+          "es-ES": "Docker"
+        },
+        "aliases": [],
+        "kind": "technology"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "name": {
+      "pt-BR": "Ferramentas",
+      "en-US": "Tools",
+      "es-ES": "Herramientas"
+    },
+    "skills": [
+      {
+        "id": "git",
+        "name": {
+          "pt-BR": "Git",
+          "en-US": "Git",
+          "es-ES": "Git"
+        },
+        "aliases": [],
+        "kind": "technology"
+      },
+      {
+        "id": "github-copilot",
+        "name": {
+          "pt-BR": "GitHub Copilot",
+          "en-US": "GitHub Copilot",
+          "es-ES": "GitHub Copilot"
+        },
+        "aliases": ["copilot"],
+        "kind": "technology"
+      },
+      {
+        "id": "opentelemetry",
+        "name": {
+          "pt-BR": "OpenTelemetry",
+          "en-US": "OpenTelemetry",
+          "es-ES": "OpenTelemetry"
+        },
+        "aliases": ["otel"],
+        "kind": "technology"
+      },
+      {
+        "id": "claude-code",
+        "name": {
+          "pt-BR": "Claude Code",
+          "en-US": "Claude Code",
+          "es-ES": "Claude Code"
+        },
+        "aliases": ["claude"],
+        "kind": "technology"
+      }
+    ]
+  },
+  {
+    "id": "technical-leadership",
+    "name": {
+      "pt-BR": "Liderança técnica",
+      "en-US": "Technical leadership",
+      "es-ES": "Liderazgo técnico"
+    },
+    "skills": [
+      {
+        "id": "technical-leadership",
+        "name": {
+          "pt-BR": "Liderança técnica",
+          "en-US": "Technical leadership",
+          "es-ES": "Liderazgo técnico"
+        },
+        "aliases": [
+          "technical leadership",
+          "tech lead",
+          "lideranca tecnica",
+          "liderazgo tecnico",
+          "technical lead",
+          "leadership",
+          "lideranca",
+          "liderazgo"
+        ],
+        "kind": "practice"
+      },
+      {
+        "id": "technological-innovation",
+        "name": {
+          "pt-BR": "Inovação tecnológica",
+          "en-US": "Technological innovation",
+          "es-ES": "Innovación tecnológica"
+        },
+        "aliases": ["technology innovation"],
+        "kind": "practice"
+      }
+    ]
+  }
+]

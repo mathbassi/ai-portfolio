@@ -1,0 +1,60 @@
+{
+  "id": "profile",
+  "visibility": "public",
+  "name": "Matheus Bassi",
+  "monogram": "MB",
+  "headline": "AI Technical Lead",
+  "disciplines": ["AI Agents", "Quality Engineering & Automation"],
+  "company": "NTT DATA",
+  "location": {
+    "pt-BR": "Brasil",
+    "en-US": "Brazil",
+    "es-ES": "Brasil"
+  },
+  "summary": {
+    "pt-BR": "Matheus Bassi é AI Technical Lead na NTT DATA. Trabalha com agentes de IA, servidores MCP e engenharia de qualidade, em projetos internacionais. Atua com qualidade de software desde 2018.",
+    "en-US": "Matheus Bassi is an AI Technical Lead at NTT DATA. He works with AI agents, MCP servers and quality engineering, on international projects. He has worked in software quality since 2018.",
+    "es-ES": "Matheus Bassi es AI Technical Lead en NTT DATA. Trabaja con agentes de IA, servidores MCP e ingeniería de calidad, en proyectos internacionales. Trabaja en calidad de software desde 2018."
+  },
+  "specialties": [
+    {
+      "id": "agents",
+      "title": {
+        "pt-BR": "Agentes de IA e MCP",
+        "en-US": "AI agents and MCP",
+        "es-ES": "Agentes de IA y MCP"
+      },
+      "text": {
+        "pt-BR": "Criação de agentes de IA, orquestração entre eles e servidores MCP que os conectam a ferramentas.",
+        "en-US": "Building AI agents, orchestration between them, and MCP servers that connect them to tools.",
+        "es-ES": "Creación de agentes de IA, orquestación entre ellos y servidores MCP que los conectan con herramientas."
+      }
+    },
+    {
+      "id": "quality",
+      "title": {
+        "pt-BR": "Engenharia de qualidade",
+        "en-US": "Quality engineering",
+        "es-ES": "Ingeniería de calidad"
+      },
+      "text": {
+        "pt-BR": "Automação de testes Web, API e Mobile, e uso de IA no dia a dia de QA.",
+        "en-US": "Web, API and mobile test automation, and the use of AI in daily QA work.",
+        "es-ES": "Automatización de pruebas web, API y móvil, y uso de IA en el día a día de QA."
+      }
+    },
+    {
+      "id": "integration",
+      "title": {
+        "pt-BR": "Integração de IA",
+        "en-US": "AI integration",
+        "es-ES": "Integración de IA"
+      },
+      "text": {
+        "pt-BR": "Modelos de linguagem, GitHub Copilot e Claude Code aplicados ao desenvolvimento de software.",
+        "en-US": "Language models, GitHub Copilot and Claude Code applied to software development.",
+        "es-ES": "Modelos de lenguaje, GitHub Copilot y Claude Code aplicados al desarrollo de software."
+      }
+    }
+  ]
+}

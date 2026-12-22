@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+.wrangler
+packages/shared/src/generated
+playwright-report
+test-results
+package-lock.json
+*.md

@@ -1,0 +1,21 @@
+# Copy to .dev.vars. Every value is optional.
+
+# Adds a "metrics" event to the chat stream.
+DIAGNOSTICS="true"
+
+# Extra secret mixed into the daily hash of visitor IPs (used only as a rate limit key).
+# In production: npx wrangler secret put IP_HASH_SALT
+IP_HASH_SALT=""
+
+# Gemini API key, for the natural voice: https://aistudio.google.com/apikey
+# Empty: voice of the browser. In production: npx wrangler secret put GEMINI_API_KEY --env=""
+GEMINI_API_KEY=""
+
+# Google Cloud Text-to-Speech key, only with SPEECH_PROVIDER "google".
+GOOGLE_TTS_API_KEY=""
+
+# Form that receives the messages left through the assistant. See docs/DEPLOY.md, section 11.
+# Google Forms: https://docs.google.com/forms/d/e/<id>/formResponse
+CONTACT_FORM_URL=""
+# Fields for name, email and message, in this order. Google Forms: "entry.111,entry.222,entry.333"
+CONTACT_FORM_FIELDS="name,email,message"

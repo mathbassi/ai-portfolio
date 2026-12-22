@@ -1,0 +1,20 @@
+{
+  "name": "@portfolio/worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets-dir": "node -e \"fs.mkdirSync('../web/dist', { recursive: true })\"",
+    "predev": "npm run assets-dir",
+    "dev": "wrangler dev --port 8787 --env=\"\" --var ENVIRONMENT:development",
+    "predev:mock": "npm run assets-dir",
+    "dev:mock": "wrangler dev --port 8787 --env mock",
+    "prebuild": "npm run assets-dir",
+    "build": "wrangler deploy --dry-run --env=\"\" --outdir dist",
+    "deploy": "wrangler deploy --env=\"\""
+  },
+  "dependencies": {
+    "hono": "^5.0.4",
+    "zod": "^4.6.7"
+  }
+}

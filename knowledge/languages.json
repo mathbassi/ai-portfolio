@@ -1,0 +1,44 @@
+[
+  {
+    "id": "portuguese",
+    "name": {
+      "pt-BR": "Português",
+      "en-US": "Portuguese",
+      "es-ES": "Portugués"
+    },
+    "level": {
+      "pt-BR": "Nativo",
+      "en-US": "Native",
+      "es-ES": "Nativo"
+    },
+    "visibility": "public"
+  },
+  {
+    "id": "english",
+    "name": {
+      "pt-BR": "Inglês",
+      "en-US": "English",
+      "es-ES": "Inglés"
+    },
+    "level": {
+      "pt-BR": "Intermediário",
+      "en-US": "Intermediate",
+      "es-ES": "Intermedio"
+    },
+    "visibility": "public"
+  },
+  {
+    "id": "spanish",
+    "name": {
+      "pt-BR": "Espanhol",
+      "en-US": "Spanish",
+      "es-ES": "Español"
+    },
+    "level": {
+      "pt-BR": "Intermediário",
+      "en-US": "Intermediate",
+      "es-ES": "Intermedio"
+    },
+    "visibility": "public"
+  }
+]

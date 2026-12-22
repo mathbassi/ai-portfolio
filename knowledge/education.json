@@ -1,0 +1,12 @@
+[
+  {
+    "id": "unip-computer-science",
+    "course": {
+      "pt-BR": "Estudos em Ciência da Computação",
+      "en-US": "Studies in Computer Science",
+      "es-ES": "Estudios de Ciencias de la Computación"
+    },
+    "institution": "Universidade Paulista",
+    "visibility": "public"
+  }
+]

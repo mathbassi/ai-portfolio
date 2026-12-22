@@ -1,0 +1,34 @@
+[
+  {
+    "id": "anthropic-ai-fluency",
+    "name": "AI Fluency: Framework and foundations",
+    "issuer": "Anthropic (Claude Academy)",
+    "date": "2026-12",
+    "url": "https://academy.claude.com/verify/a548be69eefb5a84aadae17284cfb5c3",
+    "visibility": "public"
+  },
+  {
+    "id": "google-cloud-intro-generative-ai",
+    "name": "Introduction to Generative AI",
+    "issuer": "Google Cloud",
+    "date": "2026-12",
+    "visibility": "public"
+  },
+  {
+    "id": "dio-javascript-es6",
+    "name": "JavaScript ES6 essencial",
+    "issuer": "DIO",
+    "date": "2019-07",
+    "credentialId": "DF77CF4F",
+    "url": "https://www.dio.me/certificate/DF77CF4F/share",
+    "visibility": "public"
+  },
+  {
+    "id": "udemy-javascript",
+    "name": "Introdução à linguagem JavaScript",
+    "issuer": "Udemy",
+    "date": "2019-06",
+    "credentialId": "UC-Y1G163DB",
+    "visibility": "public"
+  }
+]
