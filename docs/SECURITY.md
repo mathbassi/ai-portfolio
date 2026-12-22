@@ -16,7 +16,7 @@
 
 | Camada | Alcance |
 |---|---|
-| 30 requisições por minuto por IP | Por localidade da Cloudflare, aproximado |
+| 30 requisições por minuto por IP, em cada endpoint | Global e exato, na memória do Durable Object. Em IPv6 vale a rede /64. Antes dele, o Rate Limiting da Cloudflare barra parte do excesso |
 | 20 por minuto por sessão | Complementar: o identificador vem do navegador e pode ser trocado |
 | 9.000 Neurons por dia e chamadas simultâneas | Global, em um Durable Object |
 | 60 mil caracteres falados por dia e 900 mil por mês | Global, no mesmo Durable Object |

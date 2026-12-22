@@ -2,14 +2,19 @@ import { knowledge, readChatEvents, type ChatEvent } from '@portfolio/shared';
 import { describe, expect, it, vi } from 'vitest';
 import { createApp } from './app';
 import type { Env } from './env';
-import { gather, setup, text, visibleText } from './testing';
+import { fakeUsage, gather, setup, text, visibleText } from './testing';
 
 const limiter = (success = true) => ({ limit: vi.fn(() => Promise.resolve({ success })) });
 const HOST = 'https://portfolio.example';
 
 function client(s = setup([text('Resposta do '), text('modelo.')]), env: Partial<Env> = {}) {
   const app = createApp(() => s.deps);
-  const bindings: Env = { RATE_LIMIT_IP: limiter(), RATE_LIMIT_SESSION: limiter(), ...env };
+  const bindings: Env = {
+    RATE_LIMIT_IP: limiter(),
+    RATE_LIMIT_SESSION: limiter(),
+    USAGE: fakeUsage(),
+    ...env,
+  };
   const pending: Promise<unknown>[] = [];
   const ctx = {
     waitUntil: (p: Promise<unknown>) => void pending.push(p),
@@ -99,9 +104,17 @@ describe('POST /api/chat', () => {
     expect((await session.chat('oi', { 'x-session-id': 'abcdefgh' })).status).toBe(429);
   });
 
-  it('does not call the model when the limiter fails', async () => {
-    const broken = { limit: () => Promise.reject(new Error('down')) };
-    const c = client(undefined, { RATE_LIMIT_IP: broken });
+  it('refuses what the exact count refuses, even when the bindings let it pass', async () => {
+    const c = client(undefined, { USAGE: fakeUsage(() => Promise.resolve(false)) });
+    expect((await c.chat('Conte uma curiosidade')).status).toBe(429);
+    expect(c.s.provider.requests).toHaveLength(0);
+  });
+
+  it.each<[string, Partial<Env>]>([
+    ['binding', { RATE_LIMIT_IP: { limit: () => Promise.reject(new Error('down')) } }],
+    ['exact count', { USAGE: fakeUsage(() => Promise.reject(new Error('down'))) }],
+  ])('does not call the model when the %s fails', async (_name, env) => {
+    const c = client(undefined, env);
     const all = await events(await c.chat('Conte uma curiosidade'));
     expect(all).toContainEqual({
       type: 'source',

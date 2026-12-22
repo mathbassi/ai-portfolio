@@ -18,6 +18,7 @@ export interface Env {
   NEURONS_PER_M_INPUT?: Var;
   NEURONS_PER_M_OUTPUT?: Var;
   DAILY_NEURON_BUDGET?: Var;
+  VISITOR_REQUESTS_PER_MINUTE?: Var;
   MAX_CONCURRENT_MODEL_CALLS?: Var;
   FIRST_TOKEN_TIMEOUT_MS?: Var;
   TOTAL_TIMEOUT_MS?: Var;
@@ -48,6 +49,7 @@ export interface Config {
   neuronsPerMOutput: number;
   dailyNeuronBudget: number;
   maxConcurrent: number;
+  visitorPerMinute: number;
   firstTokenTimeoutMs: number;
   totalTimeoutMs: number;
   allowedOrigins: string[];
@@ -82,6 +84,7 @@ export function readConfig(env: Env): Config {
     neuronsPerMOutput: number(env.NEURONS_PER_M_OUTPUT, 36400),
     dailyNeuronBudget: number(env.DAILY_NEURON_BUDGET, 9000),
     maxConcurrent: number(env.MAX_CONCURRENT_MODEL_CALLS, 4),
+    visitorPerMinute: number(env.VISITOR_REQUESTS_PER_MINUTE, 30),
     firstTokenTimeoutMs: number(env.FIRST_TOKEN_TIMEOUT_MS, 8000),
     totalTimeoutMs: number(env.TOTAL_TIMEOUT_MS, 25000),
     allowedOrigins: (env.ALLOWED_ORIGINS ?? '')

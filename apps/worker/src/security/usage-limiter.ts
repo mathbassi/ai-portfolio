@@ -3,12 +3,20 @@ import { DurableObject } from 'cloudflare:workers';
 import { takeMessage, type ContactLedger } from '../contact';
 import { count, fits, refreshSpeech, type SpeechLedger, type SpeechLimits } from '../speech/budget';
 import { acquire, refresh, settle, type LedgerLimits, type LedgerState } from './budget';
+import { MinuteCounter } from './rate-limit';
 
 /**
  * Single global instance that counts estimated neurons, concurrent model calls and spoken characters.
  * Methods are synchronous, so two requests can never read the same balance.
  */
 export class UsageLimiter extends DurableObject {
+  private readonly requests = new MinuteCounter();
+
+  /** False when this visitor used up the current minute. */
+  takeRequest(key: string, limit: number): boolean {
+    return this.requests.take(key, limit, Date.now());
+  }
+
   private load(): LedgerState {
     return refresh(this.ctx.storage.kv.get<LedgerState>('ledger'), Date.now());
   }

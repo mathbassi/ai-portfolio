@@ -1,5 +1,5 @@
 import type { ChatEvent } from '@portfolio/shared';
-import { readConfig, type Config } from './env';
+import { readConfig, type Config, type Env } from './env';
 import type { AgentDeps } from './agent/model-call';
 import {
   ProviderError,
@@ -62,6 +62,10 @@ export class FakeBudget implements ModelBudget {
     return Promise.resolve(this.refusal === 'quota_exhausted');
   }
 }
+
+/** The exact count of requests, which lets everything pass unless told otherwise. */
+export const fakeUsage = (takeRequest: () => Promise<boolean> = () => Promise.resolve(true)) =>
+  ({ idFromName: () => 'id', get: () => ({ takeRequest }) }) as unknown as Env['USAGE'];
 
 export const testSigner = () => hmacSigner(() => Promise.resolve('test-secret'));
 const noSigner: AnswerSigner = {

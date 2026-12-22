@@ -2,7 +2,7 @@ import { LIMITS, LOCALES } from '@portfolio/shared';
 import { describe, expect, it, vi } from 'vitest';
 import { createApp, createSpeechDeps } from '../app';
 import { readConfig, type Env } from '../env';
-import { setup } from '../testing';
+import { fakeUsage, setup } from '../testing';
 import { count, durableSpeechBudget, fits, refreshSpeech, type SpeechBudget } from './budget';
 import {
   createSpeechProvider,
@@ -48,7 +48,12 @@ function client(speech: Partial<SpeechDeps> = {}, env: Partial<Env> = {}) {
     () => ({ provider, budget, cache: undefined, ...speech }),
   );
   const limiter = { limit: () => Promise.resolve({ success: true }) };
-  const bindings: Env = { RATE_LIMIT_IP: limiter, RATE_LIMIT_SESSION: limiter, ...env };
+  const bindings: Env = {
+    RATE_LIMIT_IP: limiter,
+    RATE_LIMIT_SESSION: limiter,
+    USAGE: fakeUsage(),
+    ...env,
+  };
   const ctx = {
     waitUntil: () => undefined,
     passThroughOnException: () => undefined,

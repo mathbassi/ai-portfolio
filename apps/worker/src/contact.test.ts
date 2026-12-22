@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { createApp } from './app';
 import { DAILY_MESSAGES, formDelivery, takeMessage, type ContactDeps } from './contact';
-import { setup } from './testing';
+import { fakeUsage, setup } from './testing';
 
 const REQUEST = { name: 'Ana', email: 'ana@example.com', message: 'Olá & até logo' };
 const HOST = 'https://portfolio.example';
@@ -65,7 +65,7 @@ describe('POST /api/contact', () => {
         body: JSON.stringify(body),
         headers: { origin: HOST, 'content-type': 'application/json' },
       },
-      { RATE_LIMIT_IP: limiter, RATE_LIMIT_SESSION: limiter },
+      { RATE_LIMIT_IP: limiter, RATE_LIMIT_SESSION: limiter, USAGE: fakeUsage() },
     );
     return { response, s };
   };
